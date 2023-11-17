@@ -24,7 +24,7 @@ convertArrayStringsToNumbers();
 ### Opdracht 2
 
 Hier moesten we de volgende namen in data in normale tekst weergeven, met alleen eerste letter hoofdletter.
-```
+```Javascript
 function convertArrayStringsToCapitalized() {
   const data = [
     "robert",
