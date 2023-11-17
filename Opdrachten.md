@@ -49,7 +49,7 @@ convertArrayStringsToCapitalized();
 
 ```
 
-Opdracht 3
+### Opdracht 3
 Pas de data die binnenkomst aan
 ```Javascript
 function transformArrOfObj() {
