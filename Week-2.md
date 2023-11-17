@@ -1,3 +1,5 @@
+### Onderzoek
+
 Week 2 stond in het onderzoek naar de final assesment, wat wil ik gaan maken, waarom wil ik dat maken en waar haal ik inspiratie uit. 
 
 In eerste instantie leek het mij leuk om iets met sport te doen, bijvoorbeeld te kijken naar statistieken van een seizoen. Ik ben zelf fan van MMA, dus leek het mijn leuk om hier iets in te zoeken met bijvoorbeeld statistieken van verschillende vechters. Ik zag helaas dat iemand in de klas ook een soortgelijk idee had, dus ben ik verder gaan kijken. 
