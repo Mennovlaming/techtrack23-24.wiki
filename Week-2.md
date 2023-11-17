@@ -31,3 +31,10 @@ ADE 2023 | 500000 | 2900 | 200 | 1000
 
 </google-sheets-html-origin>
 
+Bronnen: 
+https://www.festivalinfo.nl/festival/23070/Amsterdam-Dance-Event/2017/
+https://nl.wikipedia.org/wiki/Amsterdam_Dance_Event#:~:text=ADE%20bestaat%20uit%20het%20ADE,eerst%20meer%20dan%20500.000%20bezoekers.
+https://www.parool.nl/amsterdam-dance-event/recordaantal-van-half-miljoen-bezoekers-voor-ade~b405af09/
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwipls7l_8qCAxXnN-wKHYp3B1EQFnoECCMQAQ&url=https%3A%2F%2Fwww.marketingtribune.nl%2Falgemeen%2Fnieuws%2F2023%2F10%2Frecord-half-miljoen-bezoekers-voor-ade%2Findex.xml&usg=AOvVaw3Mtub5xHsRXpP2_U8ULKJZ&opi=89978449
+https://www.festivalinfo.nl/news/47051/ADE-2019-groot-succes-2020-datum-bekend-gemaakt/
+
