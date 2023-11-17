@@ -50,7 +50,8 @@ convertArrayStringsToCapitalized();
 ```
 
 ### Opdracht 3
-Pas de data die binnenkomst aan
+
+Pas de data die binnenkomt aan
 ```Javascript
 function transformArrOfObj() {
   const transformedData = data
