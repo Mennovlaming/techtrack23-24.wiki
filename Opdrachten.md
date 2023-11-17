@@ -1,3 +1,5 @@
+## Dinsdag
+
 ### Opdracht 1
 
 Ik heb hier geleerd hoe ik verschillende soorten data als nummers kan krijgen met data.map.
@@ -77,3 +79,5 @@ function transformArrOfObj() {
 transformArrOfObj();
 
 ```
+
+## Donderdag
