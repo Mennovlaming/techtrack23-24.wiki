@@ -165,3 +165,81 @@ data.forEach(obj => {
 
 generateTable();
 ```
+
+
+### Opdracht 2
+
+```Javascript
+const data = [
+	{
+		id: 1,
+		name: 'ROBERT',
+		kaas: false,
+		coords: {
+			lat: "52.3676",
+			long: "4.9041"
+		}
+	},
+	{
+		id: "2",
+		name: 'viNcent',
+		kaas: "true",
+		coords: {
+			lat: "52.3676",
+			long: "4.9041"
+		}
+	},
+	{
+		id: 3,
+		name: 'laura',
+		kaas: true,
+		coords: {
+			lat: "52.3676",
+			long: "4.9041"
+		}
+	},
+]
+
+function generateTable() {
+  
+  // EDIT THE DATA
+  // TURN ID'S INTO NUMBERS, CORRECTLY FORMAT NAMES
+  
+  const modifiedData = data.map(obj => {
+    obj.id = parseInt(obj.id, 10);
+    obj.name = obj.name[0].toUpperCase() + obj.name.slice(1).toLowerCase();
+    obj.kaas = obj.kaas.toString();
+    obj.coords = `lat: ${obj.coords.lat}, long: ${obj.coords.long}`;
+    
+    return obj;
+    
+  });
+  
+  
+  // MAKING THE TABLE
+  
+	// var entireTable = document.getElementsByTagName("table");
+  var tableHeading = document.querySelector("thead tr");
+  var tableBody = document.querySelector("tbody");
+  
+  Object.keys(data[0]).forEach(key => {
+    let newElement = document.createElement('th');
+    
+    newElement.textContent = key;
+		tableHeading.appendChild(newElement);
+  })
+  
+  data.forEach(obj => {
+		let tr = document.createElement('tr');
+		tableBody.appendChild(tr); 
+    
+    for (const [key, value] of Object.entries(obj)) {
+			let tableData = document.createElement('td');
+			tableData.textContent = value;
+			tr.appendChild(tableData);
+		}
+	})
+}
+
+generateTable();
+```
