@@ -243,3 +243,12 @@ function generateTable() {
 
 generateTable();
 ```
+
+### Vrijdag: SVG opdracht
+Vrijdag kregen wij les over SVG, hoe dit in grote lijnen werkt, en hoe je deze kan aanpassen en zou kunnen gebruiken in bijvoorbeeld een datavis. Als opdracht mochten wij in codepen een emoji namaken.
+
+https://codepen.io/mennovlaming/pen/vYbBWaG
+
+<img width="1104" alt="image" src="https://github.com/Mennovlaming/techtrack23-24/assets/24406793/f23109f5-c8c0-4a72-a7b2-ed797e36d07d">
+
+
