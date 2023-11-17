@@ -14,4 +14,20 @@ https://followthebeat.nl/agenda/festivals
 
 Om een interessante dataset te vinden, bleek het dat ik toch meer moest gaan zoeken naar een specifieke organisator, omdat festivals in Nederland gewoon veel te veel is.
 
-Ik heb besloten mij te limiteren tot 1 organisator, namelijk Awakenings, Awakenings geeft al jaren lang veel feesten die ook vrij bekend zijn, hierdoor verwacht ik ook wel veel data hierover te kunnen vinden. Ik zal dit misschien wel zelf ik een excel of sheets moeten zetten maar ik kan hier wel bruikbare data van vinden.
+Na een tijdje brainstormen heb ik besloten om als onderwerp ADE te gebruiken, hier is een hoop data van te vinden, ik zou hier met data visualisations meerdere jaren met elkaar kunnen vergelijken op bijvoorbeeld aantal feesten, bezoekersaantal.
+
+Na veel zoeken op nieuwsites en op de site van ADE zelf, heb ik een sheet met de volgende gegevens kunnen verzamelen:
+<google-sheets-html-origin style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">
+Editie | Bezoekersaantal | Artiesten | Locaties | Evenementen
+-- | -- | -- | -- | --
+ADE 2016 | 375000 | 2200 | 140 | 450
+ADE 2017 | 395000 | 2200 | 160 | 500
+ADE 2018 | 400000 | 2500 | 200 | 550
+ADE 2019 | 400000 | 2400 | 200 | 500
+ADE 2020 online | 0 | 0 | 0 | 0
+ADE 2021 online | 0 | 0 | 0 | 0
+ADE 2022 | 450000 | 2500 | 140 | 450
+ADE 2023 | 500000 | 2900 | 200 | 1000
+
+</google-sheets-html-origin>
+
