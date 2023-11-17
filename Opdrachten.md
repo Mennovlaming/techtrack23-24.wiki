@@ -47,4 +47,33 @@ convertArrayStringsToCapitalized();
 
 ```
 
+Opdracht 3
+Pas de data die binnenkomst aan
+```Javascript
+function transformArrOfObj() {
+  const transformedData = data
+    .map(person => {
+      //de naam naar hoofdletters voor de eerste letter en kleine letters voor de rest
+      const normalizedName = person.name.charAt(0).toUpperCase() + person.name.slice(1).toLowerCase();
 
+      //leeftijd naar een getal veranderen
+      const age = parseInt(person.age);
+
+      //return object met nieuwe gegevens
+      return {
+        name: normalizedName,
+        age: age,
+        residence: person.residence,
+      };
+    })
+    .filter(person => {
+      //filter de personen op basis van leeftijd
+      return person.age < 30;
+    });
+
+  console.log(transformedData);
+}
+
+transformArrOfObj();
+
+```
