@@ -75,7 +75,7 @@ Ik wil per editie van ADE verschillende secties hebben, dit heb ik in mijn HTML 
 
 Vervolgens wil ik vanaf de barchart door kunnen linken naar de desbetreffende section, daar zal ik dus op de een of andere manier anchor point op moeten krijgen. dit was simpel op te lossen met ```Javascript .join('a') ```.
 Vervolgens moet op deze anchor points een href komen om deze door te linken naar de juiste section: 
-```Javasscript
+```Javascript
 svg.selectAll('a')
   .on('click', function (event, d) {
     event.preventDefault();
@@ -84,3 +84,12 @@ svg.selectAll('a')
     section.scrollIntoView({ behavior: 'smooth' });
   })
 ```
+
+Nu ik een basis heb staan, wil ik dat ik de data van de ADE edities dynamisch ik kan laden, het liefst vanaf een externe file. Ik heb een file aangemaakt genaamd data.json en hier de data in verplaatst.
+
+```Javascript
+d3.json('./data.json').then((data) => {
+``` 
+Op deze manier word eerst de data geladen, dan gaat hij met deze data verder door de code heen.
+
+
