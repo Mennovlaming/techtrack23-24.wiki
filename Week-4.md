@@ -50,4 +50,25 @@ svg.append('g')
   .attr('height', (d) => height - margin.bottom - y(d.visitors));
 ``` 
 
-Ik wil per editie van ADE verschillende secties hebben, dit heb ik in mijn HTML zo gedaan: 
+Ik wil per editie van ADE verschillende secties hebben, dit heb ik in mijn HTML zo gedaan (per sectie):
+```HTML
+<section id="section-1">
+      <h2></h2>
+      <div class="articles">
+        <article>
+          <h3>Artists</h3>
+          <p id="artists-1"></p>
+          <h3>Arests</h3>
+          <p id="arests-1"></p>
+        </article>
+        <article>
+          <h3>Locations</h3>
+          <p id="locations-1"></p>
+        </article>
+        <article>
+          <h3>Events</h3>
+          <p id="events-1"></p>
+        </article>
+      </div>
+    </section>
+``` 
