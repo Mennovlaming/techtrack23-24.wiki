@@ -72,3 +72,19 @@ Ik wil per editie van ADE verschillende secties hebben, dit heb ik in mijn HTML 
       </div>
     </section>
 ``` 
+
+Vervolgens wil ik vanaf de barchart door kunnen linken naar de desbetreffende section, daar zal ik dus op de een of andere manier anchor point op moeten krijgen. dit was simpel op te lossen met ```Javascript .join('a') ```.
+Vervolgens moet op deze anchor points een href komen om deze door te linken naar de juiste section: 
+```Javasscript
+svg.selectAll('a')
+//hier selecteerd je de a links
+  .on('click', function (event, d) {
+    //niet reloaden
+    event.preventDefault();
+
+    const sectionId = this.getAttribute('href').substring(1);
+    const section = document.getElementById(sectionId);
+    section.scrollIntoView({ behavior: 'smooth' });
+    //smooth scroll
+  })
+```
