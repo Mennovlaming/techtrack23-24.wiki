@@ -1,6 +1,6 @@
 In week 3 leerden we kennis maken met D3js, een Javascript library waarmee het maken van data visualisations door middel van SVG makkelijker word gemaakt. Hiermee kan je vanaf een externe databron of bijvoorbeeld JSON mooie data visualisations creëren. 
 
-### Introductie
+### Introductie D3
 
 Om dit te begrijpen, ben ik op Youtube gaan kijken naar een uitleg video en heb ik op freecodecamp een paar opdrachten gemaakt om kennis te maken met simpele dingen ervan zoals hoe je een simpele barchart maakt.
 
