@@ -1,1 +1,0 @@
-In deze week hebben wij les gehad over SVG, het gebruik hiervan en het zelf coderen hiervan. Dit zodat we in ieder geval een klein idee hebben hoe dit werkt. Tijdens deze les krijgen we de opdracht om zelf met code een emoji na te maken.
