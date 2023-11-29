@@ -29,3 +29,24 @@ ik ben begonnen met het maken van een barchart in D3js. ik heb data die ik wil g
 ]
 ```
 
+Een interessant filmpje dat ik heb bekeken is deze: https://www.youtube.com/watch?v=BDpBAFvdjYo
+Hier word stap voor stap uitgelegd hoe je een barchart kan maken met D3JS. Mijn barchart ziet er nu zo uit: 
+//plaats hier screenshot
+
+```Javascript
+svg.append('g')
+  .selectAll('rect')
+  .data(jsonData.sort((a, b) => d3.ascending(+a.edition.match(/\d+/), +b.edition.match(/\d+/))))//sorteren op waarde
+  .append('rect')
+  .attr('x', (d, i) => x(i))
+  .attr('y', height - margin.bottom)
+  .attr('width', x.bandwidth())
+  .attr('class', 'rectangle')
+  .attr('height', 0)
+  
+  })
+  //bepaal de hoogte (y-as) op basis van de visitors
+  .attr('y', (d) => y(d.visitors))
+  .attr('height', (d) => height - margin.bottom - y(d.visitors));
+``` 
+
