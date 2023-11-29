@@ -12,3 +12,20 @@ Een promise is een object dat representeert of een bepaalde taak is voltooid of 
 
 ### Async/Await
 Met async te plaatsen voor een functie markeer je een functie als asynchroon, en met await wacht je op de voltooiing van een promise.
+
+## Barchart maken D3js
+
+ik ben begonnen met het maken van een barchart in D3js. ik heb data die ik wil gebruiken in een sheets bestand gezet, vanuit hier heb ik het in mijn JS bestand als JSON:  
+```JSON
+[
+  { "edition": "ADE 2016", "visitors": 375000, "artists": 1800, "locations": 120, "outside": 20, "events": 450, "arests": 250 },
+  { "edition": "ADE 2017", "visitors": 395000, "artists": 2200, "locations": 160, "outside": 30, "events": 500, "arests": 120 },
+  { "edition": "ADE 2018", "visitors": 400000, "artists": 2500, "locations": 200, "outside": 40, "events": 550, "arests": 74 },
+  { "edition": "ADE 2019", "visitors": 400000, "artists": 2400, "locations": 200, "outside": 40, "events": 500, "arests": 80 },
+  { "edition": "ADE 2020 online", "visitors": 100000, "artists": 0, "locations": 0, "outside": 0, "events": 0, "arests": 0 },
+  { "edition": "ADE 2021 online", "visitors": 100000, "artists": 0, "locations": 0, "outside": 0, "events": 0, "arests": 0 },
+  { "edition": "ADE 2022", "visitors": 450000, "artists": 2500, "locations": 140, "outside": 20, "events": 450, "arests": 100 },
+  { "edition": "ADE 2023", "visitors": 500000, "artists": 2900, "locations": 200, "outside": 40, "events": 1000, "arests": 200 }
+]
+```
+
