@@ -77,14 +77,10 @@ Vervolgens wil ik vanaf de barchart door kunnen linken naar de desbetreffende se
 Vervolgens moet op deze anchor points een href komen om deze door te linken naar de juiste section: 
 ```Javasscript
 svg.selectAll('a')
-//hier selecteerd je de a links
   .on('click', function (event, d) {
-    //niet reloaden
     event.preventDefault();
-
     const sectionId = this.getAttribute('href').substring(1);
     const section = document.getElementById(sectionId);
     section.scrollIntoView({ behavior: 'smooth' });
-    //smooth scroll
   })
 ```
